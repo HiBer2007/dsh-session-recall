@@ -1,0 +1,10 @@
+{
+  "meta": {
+    "title": "会话回溯",
+    "description": "给模型两个工具：搜索本会话的完整历史，把任意轮次按 JSON 完整读出——包括被上下文压缩丢弃的轮次。"
+  },
+  "tools": {
+    "session_history_search": "搜索会话记录或列出所有轮次",
+    "session_history_read": "按 JSON 读取完整的一轮"
+  }
+}

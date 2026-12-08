@@ -1,0 +1,41 @@
+{
+  "name": "@local/dsh-session-recall",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Two model-facing tools that search this session's complete event log and read one whole turn as JSON, so a model can recover content that context compaction dropped.",
+  "license": "LGPL-3.0-only",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "session-history",
+    "context-compaction"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HiBer2007/dsh-session-recall.git"
+  },
+  "homepage": "https://github.com/HiBer2007/dsh-session-recall#readme",
+  "exports": {
+    ".": "./index.js",
+    "./history": "./history.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "history.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/session-recall.test.mjs"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" }
+  }
+}

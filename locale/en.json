@@ -1,0 +1,10 @@
+{
+  "meta": {
+    "title": "Session Recall",
+    "description": "Gives the model two tools to search this session's full history and read any turn as JSON, including turns that context compaction dropped."
+  },
+  "tools": {
+    "session_history_search": "Search the session log or list its turns",
+    "session_history_read": "Read one whole turn as JSON"
+  }
+}

@@ -1,0 +1,6 @@
+- insert:
+    - id: session-recall
+      name: '@local/dsh-session-recall'
+      # This row registers two model-facing tools on the Host tool registry, so
+      # every agent in every session (any preset, any mode) can call them.
+      config: {}
