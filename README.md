@@ -1,7 +1,7 @@
 # @local/dsh-session-recall — 会话回溯
 
 [![License: LGPL v3](https://img.shields.io/badge/license-LGPL--3.0--only-blue)](LICENSE)
-[![DSH bundle](https://img.shields.io/badge/DSH-bundle-8a2be2)](https://github.com/HiBer2007)
+![DSH bundle](https://img.shields.io/badge/DSH-bundle-8a2be2)
 
 给模型两个只读工具，用来在上下文被压缩之后，把「其实还需要、但已经被丢出上下文」的会话内容找回来。
 
