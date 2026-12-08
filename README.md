@@ -102,5 +102,8 @@ node --test test/session-recall.test.mjs
 
 ## 许可证
 
-GNU Lesser General Public License v3.0（SPDX：`LGPL-3.0-only`），见 [LICENSE](LICENSE)。Copyright (c) 2026 HiBer2007。
+GNU Lesser General Public License v3.0（SPDX：`LGPL-3.0-only`）。Copyright (c) 2026 HiBer2007。
+
+- 官方许可证全文：[LICENSE](LICENSE)
+- 本项目版权与授权声明：[NOTICE](NOTICE)
 
