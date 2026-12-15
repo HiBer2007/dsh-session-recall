@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-session-recall",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "description": "Two model-facing tools that search this session's complete event log and read one whole turn as JSON, so a model can recover content that context compaction dropped.",
@@ -12,6 +12,9 @@
     "session-history",
     "context-compaction"
   ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/HiBer2007/dsh-session-recall.git"

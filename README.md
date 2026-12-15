@@ -1,5 +1,8 @@
 # @local/dsh-session-recall — 会话回溯
 
+> **DSH 0.3.0-rc.2**：两个工具继续通过根 `ctx.tools` 注册，事件日志读取
+> （`Session.snapshotEvents` / `eventAt`）在 0.3 下保持兼容。
+
 [![License: LGPL v3](https://img.shields.io/badge/license-LGPL--3.0--only-blue)](LICENSE)
 ![DSH bundle](https://img.shields.io/badge/DSH-bundle-8a2be2)
 
@@ -106,4 +109,3 @@ GNU Lesser General Public License v3.0（SPDX：`LGPL-3.0-only`）。Copyright (
 
 - 官方许可证全文：[LICENSE](LICENSE)
 - 本项目版权与授权声明：[NOTICE](NOTICE)
-
